@@ -20,6 +20,9 @@ spec:
           image: BACKEND_IMAGE_PLACEHOLDER
           ports:
             - containerPort: 8080
+          envFrom:
+            - secretRef:
+                name: db-secret
           resources:
             requests:
               cpu: "500m"
